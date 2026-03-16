@@ -1,0 +1,5 @@
+{
+  "name": "OSINT Intern Simulator",
+  "description": "A beginner-friendly web-based OSINT training simulator for cybersecurity interns, featuring simulated investigation modules and educational insights.",
+  "requestFramePermissions": []
+}
